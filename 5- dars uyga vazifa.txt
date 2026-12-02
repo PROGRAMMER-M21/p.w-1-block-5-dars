@@ -1,0 +1,108 @@
+1.  1 dan 10 gacha sonlarni chiqaring. while siklidan foydalaning
+
+  sanoq = 1
+
+while sanoq <= 10:
+    print(sanoq)
+    sanoq += 1
+2.  10 dan 1 gacha teskari tartibda sonlarni chiqaring. while siklidan foydalaning.
+
+sanoq = 10
+
+while sanoq >= 1:
+    print(sanoq)
+    sanoq -= 1
+
+3.  1 dan 100 gacha bo'lgan juft sonlarni ekranga chiqaring. while siklidan foydalaning
+
+ sanoq = 2
+
+while sanoq <= 100:
+    print(sanoq)
+    sanoq += 2
+4. Foydalanuvchi son kiritadi. 1 dan shu songacha bo'lgan barcha sonlar yig'indisini
+hisoblang. Misol: Son=5 Natija=15.
+
+ n=int(input("son krt"))
+z=0
+i=1
+
+while i<=n:  
+     z=z+i   
+     i=i+1   
+     print("javob"{z})
+5. Foydalanuvchi son kiritadi. Shu sonning faktorialini hisoblang. Misol: Son=5
+Natija=120.
+
+h=int(input("iltimos son kiritng"))
+son=1
+kp=0
+
+while son<=h:
+    kp=kp+son
+    son=son*1
+   
+    print("marhamat" , son)
+
+6. Parol tekshirish (while True). To'g'ri parol: python123. To'g'ri parol kiritilmaguncha
+qayta so'rang
+
+while True:                       
+     k=input("parlo kiritng")
+     if  k=="python123":
+         print("togri ")
+         break
+     else:
+         print("notori")
+7.  Musbat son kiritish (while True). Musbat son kiritilmaguncha qayta so'rang.
+
+ while True:
+    son=int(input("son krting"))
+    if son<=0:
+        print("bu manfiy")
+        continue
+    else:
+        son>=0
+        print("musbat bu")
+        break
+8. Kalkulyator (while True). Menyu: 1-Qo'shish, 2-Ayirish, 3-Ko'paytirish, 4-Bo'lish,
+0-Chiqish. 0 tanlanmaguncha ishlasin.
+while True:      
+    s=0
+    son=int(input("son krting"))
+    if son==1:
+        print("Qoshish")
+        continue
+    elif son==2:
+        print("Ayirsh")
+        continue
+    elif son == 3:
+        print("kopaytrsh")
+        continue
+    elif son == 4:
+        print("bolish")
+        continue
+    elif son==son:
+        print("notogri son")
+        continue
+    else:
+        son==s
+        print("toxtash")
+        break
+
+9. Sonni topish o'yini (while True). Kompyuter 27 sonini belgilaydi. Kichik bo'lsa
+'Kattaroq son kiriting', katta bo'lsa 'Kichikroq son kiriting', topsa 'Tabriklaymiz!' va
+tugasin
+
+while True:
+  x =  int(input("sonni top oynni sonni tooop!"))
+  if x<27:
+      print("kichk urnb korn")
+      continue
+  elif x>27:
+      print("katta urinb korn")
+      continue
+  else:
+      x==27
+      print("topldi Tabriklashen")
+      break
